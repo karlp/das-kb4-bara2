@@ -5532,6 +5532,16 @@
 		)
 		(uuid "8145ffd0-4343-44d7-9e4e-8b86aad50204")
 	)
+	(text "I only need this if dfu is busted, and we want to do dev, we have some in hand, can hand solder if needed?"
+		(exclude_from_sim no)
+		(at 33.02 14.986 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9dd196db-851e-43fc-8773-2f4999f60062")
+	)
 	(text "row"
 		(exclude_from_sim no)
 		(at 50.8 142.24 0)
@@ -11772,10 +11782,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "aceaeca6-239c-4ec1-b683-cac1543a1411")
 		(property "Reference" "J5"
@@ -11854,7 +11864,7 @@
 				)
 			)
 		)
-		(property "lcsc2#" ""
+		(property "lcsc2#" "C41376037"
 			(at 48.26 40.64 0)
 			(hide yes)
 			(show_name no)

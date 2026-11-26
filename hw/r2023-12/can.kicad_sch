@@ -2068,6 +2068,16 @@
 		)
 		(uuid "1666ae2b-3573-433c-aa99-3931cd70981f")
 	)
+	(text "Just bin this sheet?"
+		(exclude_from_sim no)
+		(at 148.844 144.018 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "1820947d-51a7-4a8f-8f82-c97f09bf62df")
+	)
 	(text "BoNuS!!!1!!!"
 		(exclude_from_sim no)
 		(at 27.94 27.94 0)
@@ -3793,7 +3803,7 @@
 				)
 			)
 		)
-		(property "lcsc#" "C12084"
+		(property "LCSC Part #" "C12084"
 			(at 129.54 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -3815,18 +3825,7 @@
 				)
 			)
 		)
-		(property "jlc-basic" "1"
-			(at 129.54 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "lcsc2#" ""
+		(property "jlcbasic" "preferred"
 			(at 129.54 99.06 0)
 			(hide yes)
 			(show_name no)
