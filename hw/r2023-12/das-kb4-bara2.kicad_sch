@@ -134,7 +134,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Small"
+		(symbol "karl-atomic-basic:KC0603_1uF"
 			(pin_numbers
 				(hide yes)
 			)
@@ -158,7 +158,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "C_Small"
+			(property "Value" "1uF"
 				(at 0.254 -2.032 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -169,8 +169,8 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+				(at -0.508 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -191,7 +191,40 @@
 					)
 				)
 			)
-			(property "Description" "Unpolarized capacitor, small symbol"
+			(property "Description" "50V, X5R"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL10A105KB8NNNC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" "C15849"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "jlcbasic" "basic"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -224,7 +257,7 @@
 					)
 				)
 			)
-			(symbol "C_Small_0_1"
+			(symbol "KC0603_1uF_0_1"
 				(polyline
 					(pts
 						(xy -1.524 0.508) (xy 1.524 0.508)
@@ -250,7 +283,15 @@
 					)
 				)
 			)
-			(symbol "C_Small_1_1"
+			(symbol "KC0603_1uF_1_1"
+				(text "0603"
+					(at -1.524 1.27 0)
+					(effects
+						(font
+							(size 0.508 0.508)
+						)
+					)
+				)
 				(pin passive line
 					(at 0 2.54 270)
 					(length 2.032)
@@ -290,7 +331,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:XC6206PxxxMR"
+		(symbol "karl-atomic-basic:Regulator_Linear_XC6206P332MR-G"
 			(pin_names
 				(offset 0.254)
 			)
@@ -309,7 +350,7 @@
 					)
 				)
 			)
-			(property "Value" "XC6206PxxxMR"
+			(property "Value" "XC6206P332MR-G"
 				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -354,6 +395,28 @@
 					)
 				)
 			)
+			(property "LCSC Part #" "C5446"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "XC6206P332MR-G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "Torex LDO Voltage Regulator Fixed Positive"
 				(at 0 0 0)
 				(show_name no)
@@ -376,7 +439,7 @@
 					)
 				)
 			)
-			(symbol "XC6206PxxxMR_0_1"
+			(symbol "Regulator_Linear_XC6206P332MR-G_0_1"
 				(rectangle
 					(start -5.08 1.905)
 					(end 5.08 -5.08)
@@ -389,7 +452,7 @@
 					)
 				)
 			)
-			(symbol "XC6206PxxxMR_1_1"
+			(symbol "Regulator_Linear_XC6206P332MR-G_1_1"
 				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
@@ -1579,7 +1642,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:XC6206PxxxMR")
+		(lib_id "karl-atomic-basic:Regulator_Linear_XC6206P332MR-G")
 		(at 60.96 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -1633,17 +1696,7 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 60.96 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "XC6206P332MR"
+		(property "Description" "Positive 60-250mA Low Dropout Regulator, Fixed Output, SOT-23"
 			(at 60.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -1654,7 +1707,7 @@
 				)
 			)
 		)
-		(property "lcsc#" "C5446"
+		(property "MPN" "XC6206P332MR-G"
 			(at 60.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -1665,7 +1718,7 @@
 				)
 			)
 		)
-		(property "lcsc2#" ""
+		(property "LCSC Part #" "C5446"
 			(at 60.96 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -1772,7 +1825,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "karl-atomic-basic:KC0603_1uF")
 		(at 76.2 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -1784,29 +1837,29 @@
 		(fields_autoplaced yes)
 		(uuid "81df170f-3865-4bf1-8bf9-4fcf12d6a45b")
 		(property "Reference" "C14"
-			(at 73.66 57.1563 0)
+			(at 78.74 56.6471 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "1uF"
-			(at 73.66 59.6963 0)
+			(at 78.74 59.1871 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 76.2 58.42 0)
+			(at 75.692 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1827,8 +1880,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 76.2 58.42 0)
+		(property "Description" "50V, X5R"
+			(at 76.2 62.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1871,6 +1925,28 @@
 			)
 		)
 		(property "lcsc2#" ""
+			(at 76.2 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15849"
+			(at 76.2 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcbasic" "basic"
 			(at 76.2 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1980,7 +2056,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
+		(lib_id "karl-atomic-basic:KC0603_1uF")
 		(at 45.72 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -1992,29 +2068,29 @@
 		(fields_autoplaced yes)
 		(uuid "933f7d89-fc05-4294-853d-70075f7c93db")
 		(property "Reference" "C13"
-			(at 43.18 57.1563 0)
+			(at 48.26 56.6471 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "1uF"
-			(at 43.18 59.6963 0)
+			(at 48.26 59.1871 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 45.72 58.42 0)
+			(at 45.212 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2035,8 +2111,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 45.72 58.42 0)
+		(property "Description" "50V, X5R"
+			(at 45.72 62.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2079,6 +2156,28 @@
 			)
 		)
 		(property "lcsc2#" ""
+			(at 45.72 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C15849"
+			(at 45.72 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlcbasic" "basic"
 			(at 45.72 58.42 0)
 			(hide yes)
 			(show_name no)
